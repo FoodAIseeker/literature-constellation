@@ -1,0 +1,17 @@
+# 换行与二进制：跨平台 clone 后不该出事的都钉死
+* text=auto eol=lf
+*.bat binary
+*.vbs binary
+*.command text eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.plist text eol=lf
+*.txt text eol=lf
+*.db binary
+*.pdf binary
+*.jpg binary
+*.png binary
+*.icns binary
+*.zip binary

@@ -1,0 +1,83 @@
+{
+  "name": "文献海",
+  "version": "1.0.3",
+  "kind": "公开版（框架加自带文献，不含个人库）",
+  "released": "2026-11-27",
+  "schema": "paperfish-1",
+  "python": "3.10+",
+  "your_library": {
+    "path": "paperfish_data/fish.db",
+    "papers": 0,
+    "note": "出厂是空库，导入自己的文献后长出来"
+  },
+  "sample": {
+    "papers": 13,
+    "concepts": 156,
+    "cites": 172,
+    "chunks": 698,
+    "license": "开放获取（CC BY / CC BY-NC 等，逐篇来源见 docs/自带文献.md）",
+    "page": "意识海可视化/示例星图.html",
+    "db": "paperfish_data/sample/fish.db"
+  },
+  "views": [
+    "星海",
+    "星环",
+    "沉浸 3D",
+    "星云子网络"
+  ],
+  "entrypoints": {
+    "install": "install.command / install.bat",
+    "launch_macos": "星丛.app（双击起服务并打开页面，关页面后自动退出）",
+    "launch_other": "意识海可视化/启动问海.command 或 启动问海.bat",
+    "server": "意识海可视化/问海.py（页面与模型转发同端口）",
+    "cli": "python3 -m paperfish <子命令>",
+    "checkup": "python3 tools/体检.py"
+  },
+  "model_modes": {
+    "local": {
+      "base": "http://127.0.0.1:1234/v1",
+      "chat": "任意 4B / 9B 对话模型（如 qwen 的 instruct 版）",
+      "embed": "text-embedding-nomic-embed-text-v1.5",
+      "embed_dim": 768
+    },
+    "online": {
+      "providers": [
+        "DeepSeek",
+        "OpenAI",
+        "Claude",
+        "Gemini",
+        "Kimi",
+        "通义千问",
+        "智谱 GLM",
+        "火山方舟",
+        "自定义端点"
+      ],
+      "embed": "按供应商判断，OpenAI、智谱、通义、火山有向量接口；DeepSeek、Claude、Kimi、Gemini 没有"
+    },
+    "hybrid": {
+      "chat": "任意在线供应商",
+      "embed_base": "http://127.0.0.1:1234/v1",
+      "embed": "text-embedding-nomic-embed-text-v1.5"
+    }
+  },
+  "vectors": {
+    "auto": "每次检索按当前供应商算端点与模型，换供应商不用重启",
+    "presets": {
+      "openai": "text-embedding-3-small（1536 维）",
+      "zhipu": "embedding-3（2048 维）",
+      "dashscope": "text-embedding-v4（1024 维）",
+      "ark": "doubao-embedding-text-240715"
+    },
+    "manual": "换了嵌入模型后跑 python3 -m paperfish embed 补写，--rebuild 全量重写"
+  },
+  "config_precedence": [
+    "环境变量 PF_*",
+    "paperfish_data/model.json",
+    "内置默认值"
+  ],
+  "portability": {
+    "pdf_path": "库内存相对路径 pdfs/xxx.pdf，老库绝对路径按同名文件自动找回",
+    "db_home": "PAPERFISH_HOME 可指向任意含 fish.db 的目录",
+    "server_home": "问海.py 同样识别 PAPERFISH_HOME，并跟随 model.json 的端点"
+  }
+}

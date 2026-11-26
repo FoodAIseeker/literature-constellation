@@ -1,0 +1,33 @@
+# 个人库与生成物，一律不进仓库
+paperfish_data/fish.db
+paperfish_data/fish.db-*
+paperfish_data/pdfs/
+paperfish_data/model.json
+paperfish_data/deepseek_key.txt
+paperfish_data/venue_metrics.json
+paperfish_data/inbox/
+
+# 自己生成的星图（示例星图是仓库的一部分，不在此列）
+意识海可视化/文献意识海.html
+意识海可视化/8K壁纸_*.jpg
+意识海可视化/*_关系网*.png
+意识海可视化/星环_*.png
+意识海可视化/星海_*.png
+
+# 运行环境与缓存
+运行日志.txt
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# 导出与产物
+obsidian_vault/
+dist/
+*.zip
+*.bib
+
+# 启动器记住的本机位置，不进仓库
+星丛.app/Contents/Resources/repo_path.txt

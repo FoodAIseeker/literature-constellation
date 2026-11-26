@@ -1,0 +1,149 @@
+{
+  "default": "starry",
+  "list": [
+    {
+      "id": "starry",
+      "name": "纯星空",
+      "note": "无人物、无树，只有星海本体",
+      "group": "原初"
+    },
+    {
+      "id": "treeline",
+      "name": "世界树剪影",
+      "note": "只留树，不留人",
+      "group": "原初"
+    },
+    {
+      "id": "ridge",
+      "name": "山脊银河",
+      "note": "冷色山脊与银河",
+      "group": "原初"
+    },
+    {
+      "id": "nebula",
+      "name": "深空星云",
+      "note": "最暗，星点最清楚",
+      "group": "原初"
+    },
+    {
+      "id": "starport",
+      "name": "星港夜航",
+      "note": "宇宙港与星舰灯带，最像“出发”的一夜",
+      "group": "科幻"
+    },
+    {
+      "id": "abyss",
+      "name": "深海蓝洞",
+      "note": "水下光柱与浮游微粒",
+      "group": "科幻"
+    },
+    {
+      "id": "hangar",
+      "name": "机甲船坞",
+      "note": "巨型机库、垂吊钢索与暗红警示灯",
+      "group": "科幻"
+    },
+    {
+      "id": "stargate",
+      "name": "星门遗迹",
+      "note": "荒原巨环星门，环内泛着横青微光",
+      "group": "科幻"
+    },
+    {
+      "id": "neon",
+      "name": "霓虹街区",
+      "note": "雨夜赛博都市，招牌光斑落在积水里",
+      "group": "都市"
+    },
+    {
+      "id": "nighttrain",
+      "name": "深夜电铁",
+      "note": "夜行电车穿过住宅区，车窗串成暖线",
+      "group": "都市"
+    },
+    {
+      "id": "steampunk",
+      "name": "蒸汽街区",
+      "note": "铜管屋顶与街角升起的蒸汽",
+      "group": "都市"
+    },
+    {
+      "id": "ruin",
+      "name": "废墟之后",
+      "note": "藤蔓覆盖的都市废墟与断桥",
+      "group": "都市"
+    },
+    {
+      "id": "foundry",
+      "name": "熔炉之城",
+      "note": "烟囱冷却塔剪影，熔岩红光渗上来",
+      "group": "都市"
+    },
+    {
+      "id": "sakura",
+      "name": "樱雪坡道",
+      "note": "山坡樱花与城镇灯火，花瓣随风成星",
+      "group": "日常"
+    },
+    {
+      "id": "seaside",
+      "name": "夏日海堤",
+      "note": "沿海电车轨道与薄金海平线",
+      "group": "日常"
+    },
+    {
+      "id": "classroom",
+      "name": "黄昏教室",
+      "note": "夕阳斜穿窗，课桌剪影与浮尘",
+      "group": "日常"
+    },
+    {
+      "id": "snowfield",
+      "name": "雪国原野",
+      "note": "雪原孤树与极淡极光",
+      "group": "日常"
+    },
+    {
+      "id": "skyisland",
+      "name": "天空浮岛",
+      "note": "云海上的浮岛与断裂石桥",
+      "group": "幻想"
+    },
+    {
+      "id": "academy",
+      "name": "魔法讲堂",
+      "note": "哥特尖塔与悬浮的发光书页",
+      "group": "幻想"
+    },
+    {
+      "id": "wasteland",
+      "name": "剑与荒原",
+      "note": "荒原巨剑石碑，风把尘土吹成雾",
+      "group": "幻想"
+    },
+    {
+      "id": "torii",
+      "name": "和风鸟居",
+      "note": "山谷鸟居、石阶与半遮的满月",
+      "group": "幻想"
+    },
+    {
+      "id": "forest",
+      "name": "荧光森林",
+      "note": "夜林里荧光苔藓与孢子光点",
+      "group": "幻想"
+    },
+    {
+      "id": "booktower",
+      "name": "云端书塔",
+      "note": "云中悬浮的书库塔，窗洞透暖光",
+      "group": "幻想"
+    },
+    {
+      "id": "aurora",
+      "name": "极光雪岭",
+      "note": "极光下的雪山脊线与谷底薄雾",
+      "group": "幻想"
+    }
+  ]
+}

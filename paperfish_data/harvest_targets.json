@@ -1,0 +1,36 @@
+{
+  "issn": {
+    "Food Control": "0956-7135",
+    "Food Chemistry": "0308-8146",
+    "Food Microbiology": "0740-0020",
+    "International Journal of Food Microbiology": "0168-1605",
+    "Journal of Food Protection": "0362-028X",
+    "LWT": "0023-6438",
+    "Food Research International": "0963-9969",
+    "Trends in Food Science & Technology": "0924-2244",
+    "Critical Reviews in Food Science and Nutrition": "1040-8398",
+    "Comprehensive Reviews in Food Science and Food Safety": "1541-4337",
+    "Journal of Food Engineering": "0260-8774",
+    "Innovative Food Science & Emerging Technologies": "1466-8564",
+    "Food and Bioprocess Technology": "1935-5130",
+    "Journal of Food Science": "0022-1147",
+    "Foodborne Pathogens and Disease": "1535-3141",
+    "Microbial Risk Analysis": "2352-3522"
+  },
+  "cn_issn": {
+    "食品科学": "1002-6630",
+    "食品工业科技": "1002-0306",
+    "现代食品科技": "1673-9078",
+    "中国食品学报": "1009-7848",
+    "食品与发酵工业": "0253-990X",
+    "食品安全质量检测学报": "2095-0381",
+    "食品科学技术学报": "2095-6002"
+  },
+  "queries": [
+    "Listeria monocytogenes",
+    "Salmonella food",
+    "foodborne pathogen risk assessment",
+    "machine learning food microbiology",
+    "hyperspectral food authentication"
+  ]
+}

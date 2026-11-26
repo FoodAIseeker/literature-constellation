@@ -1,0 +1,5 @@
+pymupdf>=1.24.0
+numpy>=1.24.0
+# 可选：扫描件 OCR
+# pytesseract>=0.3.10
+# pillow>=10.0.0
