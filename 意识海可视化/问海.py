@@ -172,9 +172,9 @@ def _watch_tabs(srv) -> None:
         stop = False
         with TAB_LOCK:
             for k, v in list(TABS.items()):
-                if now - v > 180:
+                if now - v > 21600:
                     TABS.pop(k, None)          # 浏览器崩了、机器睡了，超时就当它没了
-            if not TABS and TAB_SEEN[0] and now - LAST_SEEN[0] > 180 and not STOP_AT[0]:
+            if not TABS and TAB_SEEN[0] and now - LAST_SEEN[0] > 21600 and not STOP_AT[0]:
                 STOP_AT[0] = now + 5
             if STOP_AT[0] and now >= STOP_AT[0]:
                 STOP_AT[0] = None
